@@ -3,6 +3,8 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import Dog from './Dog.tsx'
+
 
 function App() {
   const [count, setCount] = useState(0)
@@ -17,6 +19,7 @@ function App() {
         </div>
         <div>
           <h1>Get started</h1>
+          <Dog />
           <p>
             Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
           </p>
