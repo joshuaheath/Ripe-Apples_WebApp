@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+@theme {
+    --color-title: #df6a66;
+    --color-background: #dfebd5;
+    --color-copyright: #618b57;
+    
+  --font-display: "Comfortaa", cursive;
+  --color-light: #f5f5dc;
+  --color-dark: #333333;
+}

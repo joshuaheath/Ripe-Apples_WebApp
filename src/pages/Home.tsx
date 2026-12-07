@@ -1,4 +1,7 @@
 export default function Home() {
-  return <h1 className="text-3xl font-bold">Movies</h1>
+  return (
+  
+  <h1 className="text-3xl font-bold text-title">🍎 Ripe Apples Home</h1>
 
+  )
 }
